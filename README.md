@@ -1,14 +1,21 @@
 # Caio Alexandre
 
-Front-end @Gympass.
+**Senior Front-end Developer at Wellhub** (formerly Gympass) · Growth & Martech
 
-[![Linkedin Badge](https://img.shields.io/badge/-Caio%20Alexandre-6633cc?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/caioalexandrebr/)](https://www.linkedin.com/in/caioalexandrebr/)
-[![Gmail Badge](https://img.shields.io/badge/-caioalexandre.br@gmail.com-6633cc?style=flat-square&logo=Gmail&logoColor=white&link=mailto:caioalexandre.br@gmail.com)](mailto:caioalexandre.br@gmail.com)
-<img src="https://komarev.com/ghpvc/?username=caioalexandrebr&label=Profile%20views&color=6633CC&style=flat" alt="caioalexandrebr" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-caioalexandrebr-6633cc?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caioalexandrebr/)
+[![Email](https://img.shields.io/badge/Email-caioalexandre.br%40gmail.com-6633cc?style=flat-square&logo=gmail&logoColor=white)](mailto:caioalexandre.br@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=caioalexandrebr&label=Profile%20views&color=6633cc&style=flat-square)
 
-Hi, my name is Caio Alexandre, an enthusiastic from web interfaces development area. My successfull journey is directly connected to my main skills as learning, rating, developing innovative solutions and apply applications with the goal of comply with end user expectations with a great quality code and efficiency.
+I build the web experiences at the top of the funnel: the ones that turn visitors into leads and new customers. 9+ years in front-end, 7 of them at Wellhub.
 
-I like to work in a collaborative way, helping not only to achieve goals, but also improving the technical and professional knowledge of a team sharing my experience with them.
+### What I work on
 
-While many people are proud of achieving their goals, my biggest wish is going beyond corporative expectations, creating a successfull scenario to every one around me.
+- **End-to-end delivery:** from RFCs and ADRs to launch, across front-end, BFF and infrastructure as code
+- **AI tooling:** skills, agents and tools that automate dev workflows
+- **Growth & tracking:** connecting every lead to the full user journey
+- **Design Systems:** code quality and scalable UI components
+- **Observability:** Datadog, Sentry and Grafana
 
+### Stack
+
+React · Next.js · TypeScript · Redux · Styled Components · Storybook · GraphQL · AWS · Terraform · Jest · Playwright
